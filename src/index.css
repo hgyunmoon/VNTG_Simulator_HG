@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --kpmg-navy: #001D4A;
+    --kpmg-navy-deep: #001333;
+    --kpmg-blue: #00338D;
+    --kpmg-blue-hover: #00256B;
+    --kpmg-cobalt: #005EB8;
+    --kpmg-pacific: #0091DA;
+    --kpmg-blue-soft: #EBF2FA;
+    --kpmg-canvas: #F4F6F9;
+    --kpmg-surface: #FFFFFF;
+    --kpmg-border: #D6DEE8;
+    --kpmg-text: #0F1E36;
+    --kpmg-text-muted: #4E607A;
+    --kpmg-green: #0E7C47;
+    --kpmg-amber: #C86A00;
+    --kpmg-red: #B81D24;
+  }
+
+  html, body {
+    margin: 0;
+    padding: 0;
+    background-color: var(--kpmg-canvas);
+    color: var(--kpmg-text);
+    font-family: "Pretendard", "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", "Segoe UI", system-ui, -apple-system, sans-serif;
+    font-size: 13px;
+    line-height: 1.45;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Dense enterprise scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: #EEF2F7;
+}
+::-webkit-scrollbar-thumb {
+  background: #B8C4D4;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #7A8CA3;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #ffffff !important;
+  }
+}
